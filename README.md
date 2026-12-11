@@ -1,16 +1,17 @@
-## Hi there 👋
+### Moin. 👋
 
-<!--
-**ericbarwinsky/ericbarwinsky** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Ich habe meinen Weg über das MSIT-Bootcamp von Masterschool in die Tech-Welt gefunden – und bin bei **Python** hängengeblieben.
+Aktuell richte ich meinen Kompass Richtung **Backend und DevOps**. 
 
-Here are some ideas to get you started:
+Wenn mir Python mal zu gemütlich wird, kämpfe ich hin und wieder mit dem Borrow Checker von **Rust**. 
+Noch gewinnt meistens der Compiler, aber wir nähern uns an.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+#### Kurzprofil
+
+
+Fokus       :: Backend Engineering, DevOps & Automatisierung
+Daily       :: Python, Linux-Terminals & zu viel Kaffee
+Lernkurve   :: Rust, Clean Code & Infrastruktur-Themen
+Pflicht      :: Dark Mode (alles andere ist Körperverletzung für die Augen)
