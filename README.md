@@ -10,7 +10,7 @@ Noch gewinnt meistens der Compiler, aber wir nähern uns an.
 
 #### Kurzprofil
 
-
+```text
 Fokus       :: Backend Engineering, DevOps & Automatisierung
 Daily       :: Python, Linux-Terminals & zu viel Kaffee
 Lernkurve   :: Rust, Clean Code & Infrastruktur-Themen
